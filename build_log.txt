@@ -1,0 +1,873 @@
+Preparing build...
+Firing pre-build hooks...
+Creating packaged directory...
+Cooking assets...
+Copying raw assets...
+Generating asset registry...
+Copying scripts...
+Setting up compilation...
+Compiling...
+--- Compiling game ---
+make: Entering directory '/m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone'
+[ -d /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone/Build/GCN ] || mkdir -p /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone/Build/GCN
+[ -d /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Build/GCN ] || mkdir -p /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Build/GCN
+[ -d /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Bullet/Build/GCN ] || mkdir -p /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Bullet/Build/GCN
+[ -d Intermediate/GCN ] || mkdir -p Intermediate/GCN
+make[3]: '/m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Bullet/Build/GCN/libBullet.a' is up to date.
+Asset.cpp
+AssetDir.cpp
+AssetManager.cpp
+AssetRef.cpp
+AudioManager.cpp
+Clock.cpp
+Datum.cpp
+Engine.cpp
+EngineTypes.cpp
+FileWatcher.cpp
+Gizmos.cpp
+InputDevices.cpp
+Log.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/AssetManager.cpp: In member function 'void AssetManager::DiscoverDirectory(AssetDir*, bool)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/AssetManager.cpp:467:28: warning: unused variable 'stub' [-Wunused-variable]
+  467 |                 AssetStub* stub = RegisterAsset(dirEntry.mFilename, header.mType, directory, nullptr, engineDir, header.mUuid);
+      |                            ^~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/AssetManager.cpp: In member function 'void AssetManager::RefreshDirectory(AssetDir*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/AssetManager.cpp:562:28: warning: unused variable 'stub' [-Wunused-variable]
+  562 |                 AssetStub* stub = RegisterAsset(dirEntry.mFilename, header.mType, directory, nullptr, engineDir, header.mUuid);
+      |                            ^~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'virtual void Datum::ReadStream(Stream&, uint32_t, bool, bool)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'Scene' not handled in switch [-Wswitch]
+  421 |             switch (mType)
+      |                    ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'Material' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'TileSet' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'TileMap' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'Timeline' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:421:20: warning: enumeration value 'NodeGraphAsset' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'virtual void Datum::WriteStream(Stream&, bool) const':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'Scene' not handled in switch [-Wswitch]
+  519 |         switch (mType)
+      |                ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'Material' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'TileSet' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'TileMap' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'Timeline' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:519:16: warning: enumeration value 'NodeGraphAsset' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'void Datum::SetValue(const void*, uint32_t, uint32_t)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:711:20: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+  711 |             switch (mType)
+      |                    ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:711:20: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'void Datum::SetValueRaw(const void*, uint32_t)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:771:12: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+  771 |     switch (mType)
+      |            ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:771:12: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'virtual void Datum::DeepCopy(const Datum&, bool)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:2063:20: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+ 2063 |             switch (mType)
+      |                    ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp: In member function 'void Datum::ConstructData(DatumData&, uint32_t)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Datum.cpp:2281:12: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+ 2281 |     switch (mType)
+      |            ^
+NetDatum.cpp
+NetFunc.cpp
+NetMsg.cpp
+NetworkManager.cpp
+NodePath.cpp
+Profiler.cpp
+Property.cpp
+Renderer.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp: In member function 'bool NetDatum::ShouldReplicate() const':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Node3D' not handled in switch [-Wswitch]
+   45 |         switch (mType)
+      |                ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Widget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Text' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Quad' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Audio3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Scene' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Spline3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'SpinBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Window' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'DialogWindow' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'InputField' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'ProgressBar' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'CheckBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'ListViewWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'ListViewItemWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'DebugResourcesWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'ArrayWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Button' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Slider' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'LineEdit' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Canvas' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'ComboBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Voxel3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Terrain3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'TileMap2D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'NavMesh3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Camera3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'DirectionalLight3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Box3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Particle3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'TimelinePlayer' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'NodeGraphPlayer' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Material' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'TileSet' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'TileMap' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'Timeline' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:45:16: warning: enumeration value 'NodeGraphAsset' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp: In member function 'void NetDatum::PostReplicate()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Node3D' not handled in switch [-Wswitch]
+   95 |         switch (mType)
+      |                ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Widget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Text' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Quad' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Audio3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Scene' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Spline3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'SpinBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Window' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'DialogWindow' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'InputField' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'ProgressBar' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'CheckBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'ListViewWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'ListViewItemWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'DebugResourcesWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'ArrayWidget' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Button' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Slider' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'LineEdit' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Canvas' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'ComboBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Voxel3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Terrain3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'TileMap2D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'NavMesh3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Camera3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'DirectionalLight3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Box3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Particle3D' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'TimelinePlayer' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'NodeGraphPlayer' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Material' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'TileSet' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'TileMap' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'Timeline' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NetDatum.cpp:95:16: warning: enumeration value 'NodeGraphAsset' not handled in switch [-Wswitch]
+Script.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodePath.cpp: In function 'Node* ResolveNodePath(Node*, const std::string&)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodePath.cpp:131:27: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'std::__cxx11::basic_string<char>::size_type' {aka 'unsigned int'} [-Wsign-compare]
+  131 |     for (int32_t i = 0; i < path.size(); ++i)
+      |                         ~~^~~~~~~~~~~~~
+ScriptAutoReg.cpp
+ScriptFunc.cpp
+ScriptUtils.cpp
+SerialManager.cpp
+Signals.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp: In member function 'void Script::GatherScriptProperties()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:336:44: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+  336 |                                     switch (type)
+      |                                            ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:336:44: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp: In member function 'void Script::GatherReplicatedData()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:861:40: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+  861 |                                 switch (type)
+      |                                        ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:861:40: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:861:40: warning: enumeration value 'ComboBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp: In member function 'bool Script::DownloadDatum(lua_State*, Datum&, int, const char*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:1260:16: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+ 1260 |         switch (datum.GetType())
+      |                ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:1260:16: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:1260:16: warning: enumeration value 'ComboBox' not handled in switch [-Wswitch]
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp: In member function 'void Script::UploadDatum(Datum&, const char*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:1431:20: warning: enumeration value 'PointCloud' not handled in switch [-Wswitch]
+ 1431 |             switch (datum.mType)
+      |                    ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Script.cpp:1431:20: warning: enumeration value 'Execution' not handled in switch [-Wswitch]
+SmartPointer.cpp
+Stream.cpp
+TableDatum.cpp
+TimerManager.cpp
+TinyLLMInference.cpp
+TinyLLMManager.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/TinyLLMInference.cpp: In function 'size_t tinyllm_calc_weights_size(const TinyLLMConfig*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/TinyLLMInference.cpp:213:9: warning: unused variable 'kv_dim' [-Wunused-variable]
+  213 |     int kv_dim = n_kv_heads * head_size;
+      |         ^~~~~~
+ToolTipManager.cpp
+TweenManager.cpp
+Utilities.cpp
+WindowManager.cpp
+World.cpp
+stb_implementation.cpp
+Node.cpp
+NodeClipboard.cpp
+NodeGraphPlayer.cpp
+SpriteAnimator.cpp
+TimelinePlayer.cpp
+AnimatedSprite3d.cpp
+Audio3d.cpp
+Box3d.cpp
+Camera3d.cpp
+Capsule3d.cpp
+DirectionalLight3d.cpp
+InstancedMesh3d.cpp
+Light3d.cpp
+Mesh3d.cpp
+NavMesh3d.cpp
+Node3d.cpp
+Particle3d.cpp
+PointLight3d.cpp
+Primitive3d.cpp
+ShadowMesh3d.cpp
+SkeletalMesh3d.cpp
+Sphere3d.cpp
+Spline3d.cpp
+StaticMesh3d.cpp
+Terrain3d.cpp
+TestSpinner.cpp
+TextMesh3d.cpp
+TileMap2d.cpp
+Voxel3d.cpp
+AnimatedWidget.cpp
+ArrayWidget.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/3D/Terrain3d.cpp:776:17: warning: 'Texture* SaveTextureAsset(uint32_t, uint32_t, uint8_t*, const std::string&)' defined but not used [-Wunused-function]
+  776 | static Texture* SaveTextureAsset(uint32_t width, uint32_t height, uint8_t* pixelData, const std::string& providedPath = "")
+      |                 ^~~~~~~~~~~~~~~~
+Button.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/AnimatedWidget.cpp: In member function 'virtual void AnimatedWidget::Tick(float)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/AnimatedWidget.cpp:102:13: warning: unused variable 'prevFrame' [-Wunused-variable]
+  102 |     int32_t prevFrame = mPlayback.mCurrentFrame;
+      |             ^~~~~~~~~
+Canvas.cpp
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/External/PolyVox/include/PolyVox/CubicSurfaceExtractor.h:30,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/3D/Voxel3d.cpp:25:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/External/PolyVox/include/PolyVox/Array.h:74:45: warning: template-id not allowed for constructor in C++20 [-Wtemplate-id-cdtor]
+   74 |                 Array<noOfDims, ElementType>(const Array<noOfDims, ElementType>&) = delete;
+      |                                             ^
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/External/PolyVox/include/PolyVox/Array.h:74:45: note: remove the '< >'
+CheckBox.cpp
+ComboBox.cpp
+Console.cpp
+DebugResourcesWidget.cpp
+DialogWindow.cpp
+InputField.cpp
+LineEdit.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/ComboBox.cpp: In member function 'virtual void ComboBox::Tick(float)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/ComboBox.cpp:152:22: warning: variable 'clickedOnDropdown' set but not used [-Wunused-but-set-variable]
+  152 |                 bool clickedOnDropdown = false;
+      |                      ^~~~~~~~~~~~~~~~~
+ListViewItemWidget.cpp
+ListViewWidget.cpp
+Poly.cpp
+PolyRect.cpp
+ProgressBar.cpp
+Quad.cpp
+ScrollContainer.cpp
+Slider.cpp
+SpinBox.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Quad.cpp: In member function 'void Quad::InitVertexData()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Quad.cpp:283:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct VertexUI'; use assignment or value-initialization instead [-Wclass-memaccess]
+  283 |     memset(mVertices, 0, sizeof(mVertices));
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Graphics/GraphicsTypes.h:6,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/EngineTypes.h:14,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Widget.h:5,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Quad.h:3,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Quad.cpp:1:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Vertex.h:36:8: note: 'struct VertexUI' declared here
+   36 | struct VertexUI
+      |        ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Quad.cpp:284:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct VertexUI'; use assignment or value-initialization instead [-Wclass-memaccess]
+  284 |     memset(mBorderVertices, 0, sizeof(mBorderVertices));
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Vertex.h:36:8: note: 'struct VertexUI' declared here
+   36 | struct VertexUI
+      |        ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/ScrollContainer.cpp: In member function 'void ScrollContainer::HandleInput(float)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/ScrollContainer.cpp:318:23: warning: unused variable 'buttonOffset' [-Wunused-variable]
+  318 |                 float buttonOffset = mShowScrollButtons ? mButtonSize : 0.0f;
+      |                       ^~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Slider.cpp: In member function 'void Slider::UpdateGrabberPosition()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Nodes/Widgets/Slider.cpp:232:11: warning: unused variable 'grabberY' [-Wunused-variable]
+  232 |     float grabberY = (widgetHeight - widgetHeight) * 0.5f; // Full height grabber
+      |           ^~~~~~~~
+StatsOverlay.cpp
+Text.cpp
+ToolTipWidget.cpp
+Widget.cpp
+Window.cpp
+DataAsset.cpp
+Font.cpp
+Material.cpp
+MaterialBase.cpp
+MaterialInstance.cpp
+MaterialLite.cpp
+NodeGraphAsset.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/DataAsset.cpp: In static member function 'static bool DataAsset::HandlePropChange(Datum*, uint32_t, const void*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/DataAsset.cpp:24:28: warning: unused variable 'newPath' [-Wunused-variable]
+   24 |         const std::string& newPath = *(const std::string*)newValue;
+      |                            ^~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/MaterialLite.cpp:31:20: warning: 'gShadingModelStrings' initialized and declared 'extern'
+   31 | extern const char* gShadingModelStrings[] =
+      |                    ^~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/MaterialLite.cpp:39:20: warning: 'gVertexColorModeStrings' initialized and declared 'extern'
+   39 | extern const char* gVertexColorModeStrings[] =
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~
+ParticleSystem.cpp
+ParticleSystemInstance.cpp
+Scene.cpp
+SkeletalMesh.cpp
+SoundWave.cpp
+SpriteAnimation.cpp
+StaticMesh.cpp
+Texture.cpp
+TileMap.cpp
+TileSet.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/Scene.cpp: In member function 'NodePtr Scene::Instantiate()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/Scene.cpp:405:56: warning: comparison of integer expressions of different signedness: 'std::vector<SharedPtr<Node> >::size_type' {aka 'unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
+  405 |             NodePtr parent = (i > 0 && nodeList.size() > mNodeDefs[i].mParentIndex) ? nodeList[mNodeDefs[i].mParentIndex] : nullptr;
+      |                                        ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/Assets/Scene.cpp:407:42: warning: comparison of integer expressions of different signedness: 'std::vector<SharedPtr<Node> >::size_type' {aka 'unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
+  407 |             if (i > 0 && nodeList.size() <= mNodeDefs[i].mParentIndex)
+      |                          ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Timeline.cpp
+TinyLLMAsset.cpp
+TinyLLMTokenizerAsset.cpp
+SpriteAnimPlayback.cpp
+GraphClipboard.cpp
+GraphDomain.cpp
+GraphDomainManager.cpp
+GraphNode.cpp
+GraphProcessor.cpp
+GraphTypes.cpp
+NodeGraph.cpp
+PointCloud.cpp
+AnimationNodes.cpp
+FSMNodes.cpp
+FunctionNodes.cpp
+GizmoNodes.cpp
+InputNodes.cpp
+MaterialNodes.cpp
+MathNodes.cpp
+NavMeshNodes.cpp
+PointNodes.cpp
+ProceduralNodes.cpp
+SceneGraphNodes.cpp
+SerialGraphNodes.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodeGraph/Nodes/MaterialNodes.cpp: In member function 'virtual void FresnelNode::Evaluate()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodeGraph/Nodes/MaterialNodes.cpp:83:11: warning: unused variable 'exponent' [-Wunused-variable]
+   83 |     float exponent = GetInputValue(0).GetFloat();
+      |           ^~~~~~~~
+ShaderNodes.cpp
+SplineNodes.cpp
+ValueNodes.cpp
+VariableNodes.cpp
+AnimationDomain.cpp
+FSMDomain.cpp
+MaterialDomain.cpp
+ProceduralDomain.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodeGraph/Nodes/ValueNodes.cpp: In member function 'virtual void StringToDictionaryNode::Evaluate()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/NodeGraph/Nodes/ValueNodes.cpp:885:16: warning: unused variable 'pos' [-Wunused-variable]
+  885 |         size_t pos = 0;
+      |                ^~~
+SceneGraphDomain.cpp
+ShaderDomain.cpp
+UIDocument.cpp
+UILoader.cpp
+UIStyleSheet.cpp
+UITypes.cpp
+TimelineClip.cpp
+TimelineInstance.cpp
+TimelineTrack.cpp
+ActivateClip.cpp
+ActivateTrack.cpp
+AnimationClip.cpp
+AnimationTrack.cpp
+AudioClip.cpp
+AudioTrack.cpp
+FunctionCallClip.cpp
+FunctionCallTrack.cpp
+ScriptValueClip.cpp
+ScriptValueTrack.cpp
+TransformClip.cpp
+TransformTrack.cpp
+RuntimePluginManager.cpp
+SystemUtils.cpp
+System_Dolphin.cpp
+GraphicsUtils.cpp
+Graphics_GX.cpp
+GxUtils.cpp
+InputUtils.cpp
+InputMap.cpp
+InputActionsAsset.cpp
+Input.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Plugins/RuntimePluginManager.cpp: In static member function 'static void RuntimePluginManager::Create()':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Plugins/RuntimePluginManager.cpp:467:13: warning: unused variable 'pendingCount' [-Wunused-variable]
+  467 |         int pendingCount = sPendingRegistrations ? (int)sPendingRegistrations->size() : 0;
+      |             ^~~~~~~~~~~~
+PlayerInputSystem.cpp
+Input_Dolphin.cpp
+Audio.cpp
+Audio_Dolphin.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Graphics/GX/Graphics_GX.cpp: In function 'void GFX_UpdateTerrain3DResource(Terrain3D*, const std::vector<VertexColor>&, const std::vector<short unsigned int>&)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Graphics/GX/Graphics_GX.cpp:1323:14: warning: unused variable 'numTriangles' [-Wunused-variable]
+ 1323 |     uint32_t numTriangles = numIndices / 3;
+      |              ^~~~~~~~~~~~
+NetPlatform.cpp
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputMap.cpp:8:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:102:19: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  102 |     : public std::iterator<std::random_access_iterator_tag
+      |                   ^~~~~~~~
+In file included from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_algobase.h:65,
+                 from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/vector:64,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputTypes.h:5,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputMap.h:3,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputMap.cpp:1:
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:110:18: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  110 |     typedef std::iterator<std::random_access_iterator_tag,ValueType> BaseType;
+      |                  ^~~~~~~~
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+NetPlatformEpic.cpp
+NetPlatformSteam.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetObjectRaw(Member*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; Member = rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2430:55:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndObject(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2430 |         stack_.template Top<ValueType>()->SetObjectRaw(members, memberCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2069:40:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2069 |             bool hr = handler.EndObject(c);
+      |                       ~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2291:55:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char]'
+ 2291 |         return ParseStream<parseFlags, SourceEncoding>(s);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2300:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2300 |         return Parse<parseFlags, Encoding>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2307:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2307 |         return Parse<kParseDefaultFlags>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputMap.cpp:560:14:   required from here
+  560 |     doc.Parse(jsonStr.c_str());
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2015:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'rapidjson::GenericValue<rapidjson::UTF8<> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >'} with no trivial copy-assignment; use copy-assignment instead [-Wclass-memaccess]
+ 2015 |             std::memcpy(m, members, count * sizeof(Member));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:71:8: note: 'rapidjson::GenericValue<rapidjson::UTF8<> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >'} declared here
+   71 | struct GenericMember {
+      |        ^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetArrayRaw(rapidjson::GenericValue<Encoding, Allocator>*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2438:54:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndArray(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2438 |         stack_.template Top<ValueType>()->SetArrayRaw(elements, elementCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2099:39:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2099 |             bool hr = handler.EndArray(c);
+      |                       ~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2291:55:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char]'
+ 2291 |         return ParseStream<parseFlags, SourceEncoding>(s);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2300:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2300 |         return Parse<parseFlags, Encoding>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2307:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2307 |         return Parse<kParseDefaultFlags>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputMap.cpp:560:14:   required from here
+  560 |     doc.Parse(jsonStr.c_str());
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2002:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'class rapidjson::GenericValue<rapidjson::UTF8<> >' with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+ 2002 |             std::memcpy(e, values, count * sizeof(GenericValue));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:551:7: note: 'class rapidjson::GenericValue<rapidjson::UTF8<> >' declared here
+  551 | class GenericValue {
+      |       ^~~~~~~~~~~~
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/PlayerInputSystem.cpp:12:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:102:19: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  102 |     : public std::iterator<std::random_access_iterator_tag
+      |                   ^~~~~~~~
+In file included from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_algobase.h:65,
+                 from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/vector:64,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/InputTypes.h:5,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/PlayerInputSystem.h:3,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/PlayerInputSystem.cpp:1:
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:110:18: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  110 |     typedef std::iterator<std::random_access_iterator_tag,ValueType> BaseType;
+      |                  ^~~~~~~~
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+Network_Dolphin.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetObjectRaw(Member*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; Member = rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2430:55:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndObject(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2430 |         stack_.template Top<ValueType>()->SetObjectRaw(members, memberCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2069:40:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2069 |             bool hr = handler.EndObject(c);
+      |                       ~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2291:55:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char]'
+ 2291 |         return ParseStream<parseFlags, SourceEncoding>(s);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2300:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2300 |         return Parse<parseFlags, Encoding>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2307:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2307 |         return Parse<kParseDefaultFlags>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/PlayerInputSystem.cpp:738:14:   required from here
+  738 |     doc.Parse(jsonStr.c_str());
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2015:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'rapidjson::GenericValue<rapidjson::UTF8<> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >'} with no trivial copy-assignment; use copy-assignment instead [-Wclass-memaccess]
+ 2015 |             std::memcpy(m, members, count * sizeof(Member));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:71:8: note: 'rapidjson::GenericValue<rapidjson::UTF8<> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<>, rapidjson::MemoryPoolAllocator<> >'} declared here
+   71 | struct GenericMember {
+      |        ^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetArrayRaw(rapidjson::GenericValue<Encoding, Allocator>*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2438:54:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndArray(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2438 |         stack_.template Top<ValueType>()->SetArrayRaw(elements, elementCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2099:39:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2099 |             bool hr = handler.EndArray(c);
+      |                       ~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Handler = rapidjson::GenericDocument<rapidjson::UTF8<> >; SourceEncoding = rapidjson::UTF8<>; TargetEncoding = rapidjson::UTF8<>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; InputStream = rapidjson::GenericStringStream<rapidjson::UTF8<> >; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2291:55:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<>; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char]'
+ 2291 |         return ParseStream<parseFlags, SourceEncoding>(s);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2300:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2300 |         return Parse<parseFlags, Encoding>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2307:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*) [with Encoding = rapidjson::UTF8<>; Allocator = rapidjson::MemoryPoolAllocator<>; StackAllocator = rapidjson::CrtAllocator; Ch = char]'
+ 2307 |         return Parse<kParseDefaultFlags>(str);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Input/PlayerInputSystem.cpp:738:14:   required from here
+  738 |     doc.Parse(jsonStr.c_str());
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2002:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'class rapidjson::GenericValue<rapidjson::UTF8<> >' with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+ 2002 |             std::memcpy(e, values, count * sizeof(GenericValue));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:551:7: note: 'class rapidjson::GenericValue<rapidjson::UTF8<> >' declared here
+  551 | class GenericValue {
+      |       ^~~~~~~~~~~~
+Serial_Stub.cpp
+AnimatedSprite3d_Lua.cpp
+AnimatedWidget_Lua.cpp
+AssetManager_Lua.cpp
+Asset_Lua.cpp
+Audio3d_Lua.cpp
+Audio_Lua.cpp
+Box3d_Lua.cpp
+Button_Lua.cpp
+Camera3d_Lua.cpp
+Canvas_Lua.cpp
+Capsule3d_Lua.cpp
+CheckBox_Lua.cpp
+ComboBox_Lua.cpp
+DataAsset_Lua.cpp
+Debugger_Lua.cpp
+DialogWindow_Lua.cpp
+DirectionalLight3d_Lua.cpp
+Easing_Lua.cpp
+Engine_Lua.cpp
+Font_Lua.cpp
+Gizmos_Lua.cpp
+InputField_Lua.cpp
+Input_Lua.cpp
+InstancedMesh3d_Lua.cpp
+Light3d_Lua.cpp
+LineEdit_Lua.cpp
+ListViewItemWidget_Lua.cpp
+ListViewWidget_Lua.cpp
+Log_Lua.cpp
+LuaBindings.cpp
+LuaTypeCheck.cpp
+LuaUtils.cpp
+MaterialBase_Lua.cpp
+MaterialInstance_Lua.cpp
+MaterialLite_Lua.cpp
+Material_Lua.cpp
+Maths_Lua.cpp
+Mesh3d_Lua.cpp
+Misc_Lua.cpp
+Network_Lua.cpp
+Node3d_Lua.cpp
+NodeGraphPlayer_Lua.cpp
+Node_Lua.cpp
+Particle3d_Lua.cpp
+ParticleSystemInstance_Lua.cpp
+ParticleSystem_Lua.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Node_Lua.cpp: In static member function 'static int Node_Lua::FindChildOfType(lua_State*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Node_Lua.cpp:561:10: warning: variable 'recurse' set but not used [-Wunused-but-set-variable]
+  561 |     bool recurse = false;
+      |          ^~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Particle3d_Lua.cpp: In static member function 'static int Particle3D_Lua::SetParticleData(lua_State*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Particle3d_Lua.cpp:227:13: warning: unused variable 'startIdx' [-Wunused-variable]
+  227 |     int32_t startIdx = (index == -1) ? 0 : index;
+      |             ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Particle3d_Lua.cpp:228:13: warning: unused variable 'endIdx' [-Wunused-variable]
+  228 |     int32_t endIdx = (index == -1) ? int32_t(comp->GetNumParticles()) : index;
+      |             ^~~~~~
+PlayerInput_Lua.cpp
+PointLight3d_Lua.cpp
+PolyRect_Lua.cpp
+Poly_Lua.cpp
+Primitive3d_Lua.cpp
+ProgressBar_Lua.cpp
+Property_Lua.cpp
+Quad_Lua.cpp
+Rect_Lua.cpp
+Renderer_Lua.cpp
+SaveData_Lua.cpp
+Scene_Lua.cpp
+Script_Lua.cpp
+ScrollContainer_Lua.cpp
+Serial_Lua.cpp
+ShadowMesh3d_Lua.cpp
+Signal_Lua.cpp
+SkeletalMesh3d_Lua.cpp
+SkeletalMesh_Lua.cpp
+Slider_Lua.cpp
+SoundWave_Lua.cpp
+Sphere3d_Lua.cpp
+SpinBox_Lua.cpp
+Spline3d_Lua.cpp
+SpriteAnimation_Lua.cpp
+SpriteAnimator_Lua.cpp
+StaticMesh3d_Lua.cpp
+StaticMesh_Lua.cpp
+Stream_Lua.cpp
+System_Lua.cpp
+Terrain3d_Lua.cpp
+TextMesh3d_Lua.cpp
+Text_Lua.cpp
+Texture_Lua.cpp
+TileMap2d_Lua.cpp
+TimelinePlayer_Lua.cpp
+Timeline_Lua.cpp
+TimerManager_Lua.cpp
+TinyLLM_Lua.cpp
+ToolTipManager_Lua.cpp
+ToolTipWidget_Lua.cpp
+Tween_Lua.cpp
+UIDocument_Lua.cpp
+Vector_Lua.cpp
+Voxel3d_Lua.cpp
+Widget_Lua.cpp
+WindowManager_Lua.cpp
+Window_Lua.cpp
+World_Lua.cpp
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/UIDocument_Lua.cpp: In static member function 'static int UIDocument_Lua::LoadFromString(lua_State*)':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/UIDocument_Lua.cpp:155:17: warning: unused variable 'xmlStr' [-Wunused-variable]
+  155 |     const char* xmlStr = CHECK_STRING(L, 1);
+      |                 ^~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/UIDocument_Lua.cpp: At global scope:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/UIDocument_Lua.cpp:78:13: warning: 'void CallLuaRefFunc(lua_State*, int, Node*)' defined but not used [-Wunused-function]
+   78 | static void CallLuaRefFunc(lua_State* L, int ref, Node* arg)
+      |             ^~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/UIDocument_Lua.cpp:50:13: warning: 'void CallLuaGlobalFunc(lua_State*, const char*, Node*)' defined but not used [-Wunused-function]
+   50 | static void CallLuaGlobalFunc(lua_State* L, const char* funcName, Node* arg)
+      |             ^~~~~~~~~~~~~~~~~
+HttpClient.cpp
+HttpHandle.cpp
+HttpRequest.cpp
+HttpResponse.cpp
+HttpTypes.cpp
+JsonHelpers.cpp
+HttpBackend_3DS.cpp
+HttpBackend_Dolphin.cpp
+HttpBackend_Linux.cpp
+HttpBackend_Stub.cpp
+HttpBackend_Windows.cpp
+Http_Lua.cpp
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Http/JsonHelpers.cpp:10:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:102:19: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  102 |     : public std::iterator<std::random_access_iterator_tag
+      |                   ^~~~~~~~
+In file included from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_funcs.h:68,
+                 from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/string:49,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Http/JsonHelpers.h:5,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Http/JsonHelpers.cpp:1:
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:110:18: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  110 |     typedef std::iterator<std::random_access_iterator_tag,ValueType> BaseType;
+      |                  ^~~~~~~~
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetObjectRaw(Member*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; Member = rapidjson::GenericMember<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2430:55:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndObject(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2430 |         stack_.template Top<ValueType>()->SetObjectRaw(members, memberCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2069:40:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+ 2069 |             bool hr = handler.EndObject(c);
+      |                       ~~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<char>; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2315:48:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*, std::size_t) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<char>; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char; std::size_t = unsigned int]'
+ 2315 |         ParseStream<parseFlags, SourceEncoding>(is);
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2321:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*, std::size_t) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; Ch = char; std::size_t = unsigned int]'
+ 2321 |         return Parse<parseFlags, Encoding>(str, length);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2325:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*, std::size_t) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; Ch = char; std::size_t = unsigned int]'
+ 2325 |         return Parse<kParseDefaultFlags>(str, length);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Http/JsonHelpers.cpp:31:17:   required from here
+   31 |     outDoc.Parse(reinterpret_cast<const char*>(data), size);
+      |     ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2015:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'rapidjson::GenericValue<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >'} with no trivial copy-assignment; use copy-assignment instead [-Wclass-memaccess]
+ 2015 |             std::memcpy(m, members, count * sizeof(Member));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:71:8: note: 'rapidjson::GenericValue<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >::Member' {aka 'struct rapidjson::GenericMember<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >'} declared here
+   71 | struct GenericMember {
+      |        ^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h: In instantiation of 'void rapidjson::GenericValue<Encoding, Allocator>::SetArrayRaw(rapidjson::GenericValue<Encoding, Allocator>*, rapidjson::SizeType, Allocator&) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; rapidjson::SizeType = unsigned int]':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2438:54:   required from 'bool rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::EndArray(rapidjson::SizeType) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; rapidjson::SizeType = unsigned int]'
+ 2438 |         stack_.template Top<ValueType>()->SetArrayRaw(elements, elementCount, GetAllocator());
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2099:39:   required from 'rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParsingState rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Transit(IterativeParsingState, Token, IterativeParsingState, InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+ 2099 |             bool hr = handler.EndArray(c);
+      |                       ~~~~~~~~~~~~~~~~^~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:2173:58:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::IterativeParse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+ 2173 |             IterativeParsingState d = Transit<parseFlags>(state, t, n, is, handler);
+      |                                       ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/reader.h:560:46:   required from 'rapidjson::ParseResult rapidjson::GenericReader<SourceEncoding, TargetEncoding, StackAllocator>::Parse(InputStream&, Handler&) [with unsigned int parseFlags = 0; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Handler = rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>; SourceEncoding = rapidjson::UTF8<char>; TargetEncoding = rapidjson::UTF8<char>; StackAllocator = rapidjson::CrtAllocator]'
+  560 |             return IterativeParse<parseFlags>(is, handler);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2226:57:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::ParseStream(InputStream&) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<char>; InputStream = rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator]'
+ 2226 |         parseResult_ = reader.template Parse<parseFlags>(is, *this);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2315:48:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const typename SourceEncoding::Ch*, std::size_t) [with unsigned int parseFlags = 0; SourceEncoding = rapidjson::UTF8<char>; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; typename SourceEncoding::Ch = char; std::size_t = unsigned int]'
+ 2315 |         ParseStream<parseFlags, SourceEncoding>(is);
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2321:43:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*, std::size_t) [with unsigned int parseFlags = 0; Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; Ch = char; std::size_t = unsigned int]'
+ 2321 |         return Parse<parseFlags, Encoding>(str, length);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2325:41:   required from 'rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>& rapidjson::GenericDocument<Encoding, Allocator, StackAllocator>::Parse(const Ch*, std::size_t) [with Encoding = rapidjson::UTF8<char>; Allocator = rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>; StackAllocator = rapidjson::CrtAllocator; Ch = char; std::size_t = unsigned int]'
+ 2325 |         return Parse<kParseDefaultFlags>(str, length);
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Http/JsonHelpers.cpp:31:17:   required from here
+   31 |     outDoc.Parse(reinterpret_cast<const char*>(data), size);
+      |     ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:2002:24: warning: 'void* memcpy(void*, const void*, size_t)' writing to an object of type 'class rapidjson::GenericValue<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >' with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+ 2002 |             std::memcpy(e, values, count * sizeof(GenericValue));
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:551:7: note: 'class rapidjson::GenericValue<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator> >' declared here
+  551 | class GenericValue {
+      |       ^~~~~~~~~~~~
+In file included from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Http_Lua.cpp:26:
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:102:19: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  102 |     : public std::iterator<std::random_access_iterator_tag
+      |                   ^~~~~~~~
+In file included from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_funcs.h:68,
+                 from C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/string:49,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Engine/EngineTypes.h:3,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Http_Lua.h:4,
+                 from M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/LuaBindings/Http_Lua.cpp:1:
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/External/Assimp/contrib/rapidjson/document.h:110:18: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  110 |     typedef std::iterator<std::random_access_iterator_tag,ValueType> BaseType;
+      |                  ^~~~~~~~
+C:/devkitPro/devkitPPC/powerpc-eabi/include/c++/15.2.0/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+libEngine.a
+AddonPlugins.cpp
+EmbeddedAssets.cpp
+EmbeddedScripts.cpp
+Main.cpp
+DialogueAsset.cpp
+DialogueAssetViewer.cpp
+DialogueBoxWidget.cpp
+DialogueCoreAddon.cpp
+DialogueEvents.cpp
+DialogueJson.cpp
+DialogueManager.cpp
+DialoguePreviewWindow.cpp
+DialogueRunner.cpp
+DialogueRunner3D.cpp
+DialogueRunner3D_Lua.cpp
+DialogueValidator.cpp
+DialogueVariableStore.cpp
+Dialogue_Lua.cpp
+M:/Projects/Polyphase/Polyphase-Examples/LanternsAndLies/Packages/com.polyphase.system.character.dialogue.core/Source/Widgets/DialogueBoxWidget.cpp: In function 'Text* {anonymous}::FindLabelText(Node*)':
+M:/Projects/Polyphase/Polyphase-Examples/LanternsAndLies/Packages/com.polyphase.system.character.dialogue.core/Source/Widgets/DialogueBoxWidget.cpp:47:31: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'uint32_t' {aka 'unsigned int'} [-Wsign-compare]
+   47 |         for (int32_t i = 0; i < root->GetNumChildren(); ++i)
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~~~~
+M:/Projects/Polyphase/Polyphase-Examples/LanternsAndLies/Packages/com.polyphase.system.character.dialogue.core/Source/Widgets/DialogueBoxWidget.cpp: In member function 'virtual void DialogueBoxWidget::Start()':
+M:/Projects/Polyphase/Polyphase-Examples/LanternsAndLies/Packages/com.polyphase.system.character.dialogue.core/Source/Widgets/DialogueBoxWidget.cpp:233:35: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'uint32_t' {aka 'unsigned int'} [-Wsign-compare]
+  233 |             for (int32_t i = 0; i < p->GetNumChildren(); ++i)
+      |                                 ~~^~~~~~~~~~~~~~~~~~~~~
+linking ... Polyphase.elf
+C:/devkitPro/devkitPPC/bin/../lib/gcc/powerpc-eabi/15.2.0/../../../../powerpc-eabi/bin/ld.exe: M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone/../Engine/Build/GCN/libEngine.a(Network_Dolphin.o): in function `_Z15NET_ResolveHostPKc':
+M:/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Engine/Source/Network/Dolphin/Network_Dolphin.cpp:103:(.text._Z15NET_ResolveHostPKc+0x60): undefined reference to `net_gethostbyname'
+collect2.exe: error: ld returned 1 exit status
+make[1]: *** [/opt/devkitpro/libogc2/gamecube_rules:30: /m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone/Build/GCN/Polyphase.elf] Error 1
+make: *** [Makefile_TEMP:126: Intermediate/GCN] Error 2
+make: Leaving directory '/m/Projects/Polyphase/Polyphase/CODE/mergePolyphase/polyphase-engine/Standalone'
+Compilation failed (exit code: 2)

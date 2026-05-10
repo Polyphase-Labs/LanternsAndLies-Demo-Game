@@ -1,0 +1,606 @@
+{
+  "start": "m1_scene_enter",
+  "speakers": [
+    { "id": "player", "name": "Raya", "portrait": "spy_neutral" },
+    { "id": "guard", "name": "Tuan Pasukan", "portrait": "Guard_Idle" },
+    { "id": "cook", "name": "Auntie Sari", "portrait": "servant_neutral" },
+    { "id": "prince", "name": "Prince Kawi", "portrait": "noble_neutral" },
+    { "id": "myna", "name": "Mango", "portrait": "servant_neutral" },
+    { "id": "narrator", "name": "Narrator" }
+  ],
+  "variables": [
+    { "name": "mission", "type": "int", "default": 1 },
+    { "name": "suspicion", "type": "int", "default": 0 },
+    { "name": "castle_access", "type": "bool", "default": false },
+    { "name": "has_spice_token", "type": "bool", "default": false },
+    { "name": "has_kitchen_disguise", "type": "bool", "default": false },
+    { "name": "guard_embarrassed", "type": "bool", "default": false },
+    { "name": "ledger_found", "type": "bool", "default": false },
+    { "name": "myna_trust", "type": "int", "default": 0 },
+    { "name": "prince_helped", "type": "bool", "default": false },
+    { "name": "good_ending", "type": "bool", "default": false }
+  ],
+  "nodes": [
+    {
+      "id": "m1_scene_enter",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission1_GateApproach",
+      "jumpTargetId": "m1_intro"
+    },
+    {
+      "id": "m1_intro",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "1760. Somewhere humid, wealthy, and deeply committed to complicated hats. Raya, a spy with excellent posture and questionable aliases, approaches the castle gate.",
+      "jumpTargetId": "m1_guard_halt"
+    },
+    {
+      "id": "m1_guard_halt",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Idle",
+      "text": "Halt! Nobody enters the castle during the mango inspection. State your business, your family business, and your preferred mango texture.",
+      "choices": [
+        { "id": "m1_merchant", "text": "I am a spice merchant. My mango texture is diplomatic.", "target": "m1_spice_merchant" },
+        { "id": "m1_poet", "text": "I am the court poet. I rhyme only under threat.", "target": "m1_poet_path" },
+        { "id": "m1_guard_cousin", "text": "I am your cousin. The handsome one.", "target": "m1_cousin_path" },
+        { "id": "m1_truthish", "text": "I am here to prevent an embarrassing political disaster.", "target": "m1_truth_path" }
+      ]
+    },
+    {
+      "id": "m1_spice_merchant",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Happy",
+      "text": "Diplomatic mango. Strong answer. What spice proves you are legitimate?",
+      "choices": [
+        { "id": "m1_cardamom", "text": "Cardamom. Expensive enough to make rich people whisper.", "target": "m1_spice_success" },
+        { "id": "m1_salt", "text": "Salt. Very spicy if your personality is weak.", "target": "m1_suspicion_plus" },
+        { "id": "m1_cinnamon", "text": "Cinnamon, but I pronounce it with authority.", "target": "m1_spice_success" }
+      ]
+    },
+    {
+      "id": "m1_spice_success",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Happy",
+      "text": "Hmm. You speak like someone who has overcharged a noble. Acceptable.",
+      "variableOp": { "op": "set", "var": "has_spice_token", "value": true },
+      "jumpTargetId": "m1_gate_choice"
+    },
+    {
+      "id": "m1_poet_path",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Idle",
+      "text": "Court poet? Then complete this official security couplet: 'The moon is round, the moat is wet...'",
+      "choices": [
+        { "id": "m1_good_poem", "text": "...open the gate or I shall fret.", "target": "m1_poet_success" },
+        { "id": "m1_bad_poem", "text": "...your helmet makes your forehead sweat.", "target": "m1_guard_embarrassed" },
+        { "id": "m1_no_poem", "text": "Poetry is banned in my province for being too powerful.", "target": "m1_suspicion_plus" }
+      ]
+    },
+    {
+      "id": "m1_poet_success",
+      "type": "event",
+      "eventName": "PlaySFX_TinyGongSuccess",
+      "jumpTargetId": "m1_poet_success_line"
+    },
+    {
+      "id": "m1_poet_success_line",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Happy",
+      "text": "Terrible. Therefore authentic. Proceed carefully, word criminal.",
+      "jumpTargetId": "m1_gate_choice"
+    },
+    {
+      "id": "m1_guard_embarrassed",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Mad",
+      "text": "My forehead sweats for the KINGDOM.",
+      "variableOp": { "op": "set", "var": "guard_embarrassed", "value": true },
+      "jumpTargetId": "m1_suspicion_plus"
+    },
+    {
+      "id": "m1_cousin_path",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Suspicious",
+      "text": "Impossible. My handsome cousin is a water buffalo named Colonel Sprinkles.",
+      "choices": [
+        { "id": "m1_buffalo_salute", "text": "Yes. I shaved.", "target": "m1_suspicion_plus" },
+        { "id": "m1_apologize", "text": "Forgive me. I panicked because your helmet is very official.", "target": "m1_guard_soften" }
+      ]
+    },
+    {
+      "id": "m1_guard_soften",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Happy",
+      "text": "It is official. My mother polished it with coconut oil. Fine. Try again, but less buffalo.",
+      "jumpTargetId": "m1_guard_halt"
+    },
+    {
+      "id": "m1_truth_path",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Suspicious",
+      "text": "That is either honest or the exact sentence a spy would practice in a mirror.",
+      "choices": [
+        { "id": "m1_show_token", "text": "Show the sealed spice token from your handler.", "target": "m1_gate_choice", "conditions": [{ "var": "has_spice_token", "op": "eq", "value": true }] },
+        { "id": "m1_no_token", "text": "Point dramatically at a cloud shaped like treason.", "target": "m1_cloud_distraction" },
+        { "id": "m1_admit_spy", "text": "Fine. I am a spy, but the helpful kind.", "target": "m1_alarm_loss" }
+      ]
+    },
+    {
+      "id": "m1_cloud_distraction",
+      "type": "event",
+      "eventName": "Camera_PanToSuspiciousCloud",
+      "jumpTargetId": "m1_cloud_line"
+    },
+    {
+      "id": "m1_cloud_line",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Idle",
+      "text": "By the ancestors... that cloud does look fiscally irresponsible.",
+      "jumpTargetId": "m1_gate_choice"
+    },
+    {
+      "id": "m1_suspicion_plus",
+      "type": "event",
+      "eventName": "SuspicionPip_AddOne",
+      "jumpTargetId": "m1_suspicion_line"
+    },
+    {
+      "id": "m1_suspicion_line",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Suspicious",
+      "text": "My suspicion has grown a small mustache. Explain yourself quickly.",
+      "variableOp": { "op": "add", "var": "suspicion", "value": 1 },
+      "choices": [
+        { "id": "m1_recover_spices", "text": "Offer an emergency spice sample.", "target": "m1_spice_success" },
+        { "id": "m1_recover_run", "text": "Run directly into a decorative shrub.", "target": "m1_shrub_loss" },
+        { "id": "m1_recover_confess", "text": "Confess you are nervous around architecture.", "target": "m1_gate_choice" }
+      ]
+    },
+    {
+      "id": "m1_gate_choice",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Idle",
+      "text": "You may enter the outer courtyard. Do not touch the ceremonial gong. It is emotionally fragile.",
+      "variableOp": { "op": "set", "var": "castle_access", "value": true },
+      "choices": [
+        { "id": "m1_enter_kitchen", "text": "Enter through the kitchen path. Smell like soup. Look innocent.", "target": "m1_kitchen_event" },
+        { "id": "m1_enter_courtyard", "text": "Walk through the main courtyard like you pay taxes here.", "target": "m1_courtyard_event" },
+        { "id": "m1_touch_gong", "text": "Touch the ceremonial gong immediately.", "target": "m1_gong_loss" }
+      ]
+    },
+    {
+      "id": "m1_kitchen_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission1_Kitchen",
+      "jumpTargetId": "m1_kitchen"
+    },
+    {
+      "id": "m1_kitchen",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "servant_neutral",
+      "text": "You! New kitchen hand! Peel these mangoes or explain why your sleeves are spy-tight.",
+      "choices": [
+        { "id": "m1_peel", "text": "Peel mangoes with silent professional intensity.", "target": "m1_disguise_gain" },
+        { "id": "m1_flatter", "text": "Auntie, your soup smells like it could negotiate peace.", "target": "m1_disguise_gain" },
+        { "id": "m1_insult_soup", "text": "This soup lacks intrigue.", "target": "m1_soup_loss" }
+      ]
+    },
+    {
+      "id": "m1_disguise_gain",
+      "type": "event",
+      "eventName": "Inventory_Add_KitchenDisguise",
+      "jumpTargetId": "m1_disguise_line"
+    },
+    {
+      "id": "m1_disguise_line",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "servant_happy",
+      "text": "Fine. Wear this apron. It has survived three coups and one fish sauce incident.",
+      "variableOp": { "op": "set", "var": "has_kitchen_disguise", "value": true },
+      "jumpTargetId": "m1_mission_complete"
+    },
+    {
+      "id": "m1_courtyard_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission1_Courtyard",
+      "jumpTargetId": "m1_courtyard"
+    },
+    {
+      "id": "m1_courtyard",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Raya crosses the courtyard. A peacock judges her disguise and finds it medium believable.",
+      "choices": [
+        { "id": "m1_bow_peacock", "text": "Bow to the peacock. Respect local authority.", "target": "m1_mission_complete" },
+        { "id": "m1_ignore_peacock", "text": "Ignore the peacock and keep moving.", "target": "m1_mission_complete" },
+        { "id": "m1_argue_peacock", "text": "Argue with the peacock about rank.", "target": "m1_peacock_loss" }
+      ]
+    },
+    {
+      "id": "m1_mission_complete",
+      "type": "event",
+      "eventName": "MissionComplete_Gatecrasher",
+      "jumpTargetId": "m2_start_event"
+    },
+    {
+      "id": "m2_start_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission2_RoyalHall",
+      "jumpTargetId": "m2_intro"
+    },
+    {
+      "id": "m2_intro",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Mission 2: The Ledger and the Loud Bird. Raya must find the missing treaty ledger before dinner, when everyone becomes too full to care about diplomacy.",
+      "variableOp": { "op": "set", "var": "mission", "value": 2 },
+      "jumpTargetId": "m2_prince_panic"
+    },
+    {
+      "id": "m2_prince_panic",
+      "type": "line",
+      "speaker": "prince",
+      "portrait": "noble_neutral",
+      "text": "Are you the discreet agent? Good. I misplaced the treaty ledger. Also my left shoe. The ledger is more urgent, politically.",
+      "choices": [
+        { "id": "m2_reassure", "text": "I will find it before anyone weaponizes dinner.", "target": "m2_prince_help" },
+        { "id": "m2_mock", "text": "How does a prince lose a treaty? Did it walk away in tiny pants?", "target": "m2_prince_offended" },
+        { "id": "m2_shoe", "text": "The shoe may be the key. I have seen stranger coups.", "target": "m2_shoe_path" }
+      ]
+    },
+    {
+      "id": "m2_prince_help",
+      "type": "line",
+      "speaker": "prince",
+      "portrait": "noble_laugh",
+      "text": "Excellent. I trust you completely, which is what got me into this situation several times.",
+      "variableOp": { "op": "set", "var": "prince_helped", "value": true },
+      "jumpTargetId": "m2_search_choice"
+    },
+    {
+      "id": "m2_prince_offended",
+      "type": "line",
+      "speaker": "prince",
+      "portrait": "noble_angry",
+      "text": "It was a very emotional ledger. Perhaps it needed space.",
+      "variableOp": { "op": "add", "var": "suspicion", "value": 1 },
+      "jumpTargetId": "m2_search_choice"
+    },
+    {
+      "id": "m2_shoe_path",
+      "type": "event",
+      "eventName": "QuestMarker_Show_LeftShoe",
+      "jumpTargetId": "m2_shoe_line"
+    },
+    {
+      "id": "m2_shoe_line",
+      "type": "line",
+      "speaker": "prince",
+      "portrait": "noble_neutral",
+      "text": "If the shoe is involved, please do not tell my mother. She already suspects my feet are cursed.",
+      "jumpTargetId": "m2_search_choice"
+    },
+    {
+      "id": "m2_search_choice",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The royal hall offers three leads: the kitchen, the archives, and a myna bird loudly repeating state secrets near a window.",
+      "choices": [
+        { "id": "m2_archives", "text": "Search the archives for the ledger.", "target": "m2_archives_event" },
+        { "id": "m2_kitchen", "text": "Question Auntie Sari in the kitchen.", "target": "m2_kitchen_return_event" },
+        { "id": "m2_myna", "text": "Interrogate the bird. Politely. It has witnesses.", "target": "m2_myna_event" }
+      ]
+    },
+    {
+      "id": "m2_archives_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission2_Archives",
+      "jumpTargetId": "m2_archives"
+    },
+    {
+      "id": "m2_archives",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The archives smell of dust, ink, and the confidence of people who alphabetize secrets.",
+      "choices": [
+        { "id": "m2_check_treaty", "text": "Check the Treaty Shelf.", "target": "m2_empty_shelf" },
+        { "id": "m2_check_food", "text": "Check the Food Complaints Shelf.", "target": "m2_ledger_found" },
+        { "id": "m2_pull_random", "text": "Pull a random scroll because it looks load-bearing.", "target": "m2_scroll_loss" }
+      ]
+    },
+    {
+      "id": "m2_empty_shelf",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The Treaty Shelf is empty except for a note reading, 'Borrowed for emotional reasons.' Prince handwriting. Definitely.",
+      "jumpTargetId": "m2_search_choice"
+    },
+    {
+      "id": "m2_kitchen_return_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission2_KitchenReturn",
+      "jumpTargetId": "m2_kitchen_return"
+    },
+    {
+      "id": "m2_kitchen_return",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "servant_neutral",
+      "text": "Ledger? I saw the prince hide papers under a tray when his mother entered. Then the myna shouted, 'TREASON SNACK!' Very rude bird.",
+      "choices": [
+        { "id": "m2_thank_cook", "text": "Thank Auntie and accept a suspiciously useful dumpling.", "target": "m2_dumpling_event" },
+        { "id": "m2_accuse_cook", "text": "Accuse the soup of espionage.", "target": "m2_soup_loss" },
+        { "id": "m2_follow_bird", "text": "Follow the bird lead.", "target": "m2_myna_event" }
+      ]
+    },
+    {
+      "id": "m2_dumpling_event",
+      "type": "event",
+      "eventName": "Inventory_Add_DiplomaticDumpling",
+      "jumpTargetId": "m2_dumpling_line"
+    },
+    {
+      "id": "m2_dumpling_line",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "servant_happy",
+      "text": "Take this. If diplomacy fails, feed someone. If feeding fails, throw it accurately.",
+      "jumpTargetId": "m2_myna_event"
+    },
+    {
+      "id": "m2_myna_event",
+      "type": "event",
+      "eventName": "FSM_SetState_Mission2_WindowGarden",
+      "jumpTargetId": "m2_myna"
+    },
+    {
+      "id": "m2_myna",
+      "type": "line",
+      "speaker": "myna",
+      "portrait": "servant_neutral",
+      "text": "TREASON SNACK! PRETTY SPY! PRINCE HIDES PAPER WHERE PICKLES NAP!",
+      "choices": [
+        { "id": "m2_bribe_bird", "text": "Offer the bird the diplomatic dumpling.", "target": "m2_bird_trust", "conditions": [{ "var": "has_kitchen_disguise", "op": "eq", "value": true }] },
+        { "id": "m2_flatter_bird", "text": "Tell Mango it is the most professional bird in government.", "target": "m2_bird_trust" },
+        { "id": "m2_threaten_bird", "text": "Threaten to report Mango to the Ministry of Squawking.", "target": "m2_bird_alarm" }
+      ]
+    },
+    {
+      "id": "m2_bird_trust",
+      "type": "line",
+      "speaker": "myna",
+      "portrait": "servant_happy",
+      "text": "MANGO ACCEPTS TITLE! PAPER IN PICKLE JAR! GUARD HAS TINY MUSTACHE OF FEAR!",
+      "variableOp": { "op": "add", "var": "myna_trust", "value": 1 },
+      "jumpTargetId": "m2_pickle_event"
+    },
+    {
+      "id": "m2_pickle_event",
+      "type": "event",
+      "eventName": "RevealInteractable_PickleJar",
+      "jumpTargetId": "m2_pickle_choice"
+    },
+    {
+      "id": "m2_pickle_choice",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Behind the window garden sits a ceremonial pickle jar. It glows with the quiet shame of hidden paperwork.",
+      "choices": [
+        { "id": "m2_open_jar", "text": "Open the pickle jar carefully.", "target": "m2_ledger_found" },
+        { "id": "m2_smash_jar", "text": "Smash the jar dramatically.", "target": "m2_pickle_alarm_loss" },
+        { "id": "m2_taste_pickle", "text": "Taste one pickle first. For evidence.", "target": "m2_pickle_joke" }
+      ]
+    },
+    {
+      "id": "m2_pickle_joke",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The pickle tastes like vinegar, panic, and royal education. You find the ledger underneath anyway.",
+      "jumpTargetId": "m2_ledger_found"
+    },
+    {
+      "id": "m2_ledger_found",
+      "type": "event",
+      "eventName": "Inventory_Add_TreatyLedger",
+      "jumpTargetId": "m2_ledger_found_line"
+    },
+    {
+      "id": "m2_ledger_found_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Ledger acquired. It is sticky, but legally binding.",
+      "variableOp": { "op": "set", "var": "ledger_found", "value": true },
+      "jumpTargetId": "m2_final_choice"
+    },
+    {
+      "id": "m2_final_choice",
+      "type": "line",
+      "speaker": "prince",
+      "portrait": "noble_neutral",
+      "text": "You found it! Now how do we explain the pickle smell to the ambassador?",
+      "choices": [
+        { "id": "m2_good_truth", "text": "Tell the truth, but blame humidity for the pickle smell.", "target": "m2_good_ending" },
+        { "id": "m2_good_ceremony", "text": "Declare the pickled ledger an ancient local tradition.", "target": "m2_best_ending" },
+        { "id": "m2_bad_bird", "text": "Blame Mango the bird for all state matters.", "target": "m2_bird_revenge_loss" }
+      ]
+    },
+    {
+      "id": "m2_good_ending",
+      "type": "event",
+      "eventName": "Ending_Good_TreatySaved",
+      "jumpTargetId": "m2_good_ending_line"
+    },
+    {
+      "id": "m2_good_ending_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The ambassador accepts the explanation. The treaty is saved, the prince keeps one shoe, and Raya exits before anyone invents another emergency.",
+      "variableOp": { "op": "set", "var": "good_ending", "value": true },
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_best_ending",
+      "type": "event",
+      "eventName": "Ending_Best_NewFestivalUnlocked",
+      "jumpTargetId": "m2_best_ending_line"
+    },
+    {
+      "id": "m2_best_ending_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The ambassador is moved by the 'ancient pickled treaty ritual.' A new festival is declared. Raya receives a medal shaped like a cucumber and never explains herself.",
+      "variableOp": { "op": "set", "var": "good_ending", "value": true },
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m1_alarm_loss",
+      "type": "event",
+      "eventName": "Loss_GuardAlarm_PlayerCaptured",
+      "jumpTargetId": "m1_alarm_loss_line"
+    },
+    {
+      "id": "m1_alarm_loss_line",
+      "type": "line",
+      "speaker": "guard",
+      "portrait": "Guard_Attack",
+      "text": "A helpful spy is still a spy! Seize the helpfulness!",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m1_shrub_loss",
+      "type": "event",
+      "eventName": "Loss_PlayerFallsIntoShrub",
+      "jumpTargetId": "m1_shrub_loss_line"
+    },
+    {
+      "id": "m1_shrub_loss_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Raya dives into a shrub. The shrub contains three guards, a goat, and no escape route. Mission failed, but botanically memorable.",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m1_gong_loss",
+      "type": "event",
+      "eventName": "Loss_GongAlarm_AllGuardsSpawn",
+      "jumpTargetId": "m1_gong_loss_line"
+    },
+    {
+      "id": "m1_gong_loss_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The gong releases a noise so official that even off-duty guards report themselves. Mission failed.",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m1_soup_loss",
+      "type": "event",
+      "eventName": "Loss_CookThrowsLadle",
+      "jumpTargetId": "m1_soup_loss_line"
+    },
+    {
+      "id": "m1_soup_loss_line",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "cook_angry",
+      "text": "You insult soup in my kitchen? Out! And take your suspicious cheekbones with you!",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m1_peacock_loss",
+      "type": "event",
+      "eventName": "Loss_PeacockDuel",
+      "jumpTargetId": "m1_peacock_loss_line"
+    },
+    {
+      "id": "m1_peacock_loss_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The peacock wins the argument, the duel, and somehow your hat. Mission failed with feathers.",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_scroll_loss",
+      "type": "event",
+      "eventName": "Loss_ArchiveShelfCollapse",
+      "jumpTargetId": "m2_scroll_loss_line"
+    },
+    {
+      "id": "m2_scroll_loss_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The shelf collapses in alphabetical order. You are buried under tax scrolls. A cruel but organized defeat.",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_soup_loss",
+      "type": "event",
+      "eventName": "Loss_SoupDeclaredInnocent",
+      "jumpTargetId": "m2_soup_loss_line"
+    },
+    {
+      "id": "m2_soup_loss_line",
+      "type": "line",
+      "speaker": "cook",
+      "portrait": "cook_angry",
+      "text": "My soup has an alibi. You do not. Guards!",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_bird_alarm",
+      "type": "event",
+      "eventName": "Loss_BirdScreamsSpy",
+      "jumpTargetId": "m2_bird_alarm_line"
+    },
+    {
+      "id": "m2_bird_alarm_line",
+      "type": "line",
+      "speaker": "myna",
+      "portrait": "servant_nervous",
+      "text": "SPY! RUDE SPY! NO DUMPLING!",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_pickle_alarm_loss",
+      "type": "event",
+      "eventName": "Loss_PickleJarAlarm",
+      "jumpTargetId": "m2_pickle_alarm_loss_line"
+    },
+    {
+      "id": "m2_pickle_alarm_loss_line",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "The ceremonial jar shatters. This is apparently a felony. Mission failed in brine.",
+      "jumpTargetId": "end"
+    },
+    {
+      "id": "m2_bird_revenge_loss",
+      "type": "event",
+      "eventName": "Loss_MangoTestifiesAgainstPlayer",
+      "jumpTargetId": "m2_bird_revenge_loss_line"
+    },
+    {
+      "id": "m2_bird_revenge_loss_line",
+      "type": "line",
+      "speaker": "myna",
+      "portrait": "servant_nervous",
+      "text": "RAYA DID IT! RAYA DID PICKLE CRIME! MANGO SEE ALL!",
+      "jumpTargetId": "end"
+    },
+    { "id": "end", "type": "end" }
+  ]
+}

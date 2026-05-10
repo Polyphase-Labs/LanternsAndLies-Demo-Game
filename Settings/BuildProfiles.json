@@ -1,14 +1,32 @@
 {
     "version": 1,
-    "selectedProfileIndex": 0,
-    "nextProfileId": 2,
+    "selectedProfileIndex": 2,
+    "nextProfileId": 4,
     "currentTargetProfileId": 0,
     "profiles": [
         {
             "id": 1,
-            "name": "Default",
+            "name": "Windows",
             "platform": 0,
             "embedded": true,
+            "outputDirectory": "",
+            "useDocker": false,
+            "openDirectoryOnFinish": true
+        },
+        {
+            "id": 2,
+            "name": "Wii",
+            "platform": 4,
+            "embedded": false,
+            "outputDirectory": "",
+            "useDocker": false,
+            "openDirectoryOnFinish": true
+        },
+        {
+            "id": 3,
+            "name": "GC",
+            "platform": 3,
+            "embedded": false,
             "outputDirectory": "",
             "useDocker": false,
             "openDirectoryOnFinish": true

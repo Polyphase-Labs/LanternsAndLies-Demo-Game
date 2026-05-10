@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "addons": [
+        {
+            "id": "com.polyphase.system.character.dialogue.core",
+            "version": "0.1.0",
+            "installed": "2026-05-10T04:24:40Z",
+            "repoUrl": "https://github.com/Polyphase-Labs/com.polyphase.system.character.dialogue.core",
+            "enabled": true,
+            "enableNative": true
+        }
+    ]
+}
